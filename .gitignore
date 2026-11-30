@@ -8,3 +8,6 @@ tfplan
 # Python creates these cache files when the checker and tests run.
 __pycache__/
 *.pyc
+
+# Private slide authoring and render files.
+.codex-build/

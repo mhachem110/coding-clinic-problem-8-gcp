@@ -1,8 +1,6 @@
 # Presentation Script: GCP Terraform Plan Policy Checker
 
-- **Problem:** Coding Challenge 8
-- **Target length:** 10–12 minutes, followed by trainer questions
-**Deck:** `problem-8-gcp-plan-policy.pptx`
+**Challenge:** Problem 8 · **Talk time:** about 11 minutes · **Deck:** `problem-8-gcp-plan-policy.pptx`
 
 ## Slide 1 — GCP Terraform Plan Policy Checker
 

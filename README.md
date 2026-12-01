@@ -18,7 +18,7 @@ The checker reports every finding in one run. Values it cannot verify fail close
 
 ## Try the examples
 
-The fixtures are small synthetic plan JSON files, so the demo needs only Python 3.9 or newer.
+The checker uses only Python's standard library. The synthetic examples run with Python 3.9 or newer and do not require a Google Cloud project.
 
 ```bash
 python check_plan.py examples/pass-plan.json

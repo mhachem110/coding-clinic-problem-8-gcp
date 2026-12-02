@@ -11,3 +11,6 @@ __pycache__/
 
 # Private slide authoring and render files.
 .codex-build/
+
+# Office lock file created while a presentation is open.
+.~lock.*#

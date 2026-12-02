@@ -57,6 +57,7 @@ This workflow stops at plan inspection. It does not run `terraform apply`. Saved
 - `examples/` — Terraform configuration and passing/failing fixtures.
 - `.github/workflows/ci.yml` — offline checks on GitHub Actions.
 - `DESIGN.md` — problem statement, rules, architecture, and boundaries.
+- `PRODUCTION_LEVEL_ADJUSTMENTS.md` — proposed real-plan CI flow and safeguards.
 - `presentation/` — editable slides and presentation script.
 
 ## References
